@@ -75,5 +75,6 @@ symbols.triangular-flag
 symbols.vim-logo
 symbols.white-flag
 symbols.white-star
+travel-places.black-volga
 travel-places.earth-blue
 travel-places.wooden-ship

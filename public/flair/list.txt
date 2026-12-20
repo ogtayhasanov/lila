@@ -3514,6 +3514,7 @@ travel-places.bank
 travel-places.barber-pole
 travel-places.beach-with-umbrella
 travel-places.bicycle
+travel-places.black-volga
 travel-places.brick
 travel-places.bridge-at-night
 travel-places.building-construction
